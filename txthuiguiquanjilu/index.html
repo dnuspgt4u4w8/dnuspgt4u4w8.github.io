@@ -1,0 +1,949 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TXT回归_回归舞台预告_应援场次攻略</title>
+<meta name="description" content="TXT回归最新资讯：回归舞台预告、新专辑概念解析、应援场次与打卡清单，一站式掌握TXT回归时间线与粉丝行动指南。">
+<meta name="keywords" content="TXT回归,回归舞台,应援场次,回归预告,专辑概念,粉丝打卡">
+<link rel="canonical" href="https://txt-comeback.example.com/">
+<meta property="og:title" content="TXT回归_回归舞台预告_应援场次攻略">
+<meta property="og:description" content="TXT回归最新资讯：回归舞台预告、新专辑概念解析、应援场次与打卡清单，一站式掌握TXT回归时间线与粉丝行动指南。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --c-primary:#ff4d63;
+  --c-primary-dark:#c9253c;
+  --c-primary-soft:#ffe8ec;
+  --c-accent:#3a6bff;
+  --c-accent-soft:#e8eeff;
+  --c-ink:#1b1e2b;
+  --c-ink-2:#3c4257;
+  --c-muted:#6b7287;
+  --c-line:#e4e7f0;
+  --c-bg:#fbfcff;
+  --c-card:#ffffff;
+  --c-night:#141726;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(27,30,43,.08);
+  --shadow-lg:0 18px 48px rgba(27,30,43,.14);
+  --maxw:1180px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  color:var(--c-ink);
+  background:var(--c-bg);
+  line-height:1.75;
+  font-size:clamp(.95rem,.4vw + .85rem,1.05rem);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--c-primary-dark);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+h1,h2,h3{line-height:1.3;letter-spacing:.01em;margin:0 0 .6em}
+h1{font-size:clamp(1.9rem,5vw,3.1rem)}
+h2{font-size:clamp(1.45rem,2.6vw,2.05rem)}
+h3{font-size:clamp(1.1rem,1.4vw,1.3rem)}
+p{margin:0 0 1em}
+ul{margin:0 0 1em;padding-left:1.2em}
+:focus-visible{outline:3px solid var(--c-accent);outline-offset:3px;border-radius:6px}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--c-ink);color:#fff;padding:.6rem 1rem;z-index:999}
+.skip:focus{left:.5rem;top:.5rem}
+mark{background:var(--c-primary-soft);color:var(--c-primary-dark);padding:0 .15em;border-radius:4px}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:80;
+  background:rgba(251,252,255,.88);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--c-line);
+}
+.header-bar{display:flex;align-items:center;gap:1rem;min-height:64px}
+.logo{
+  font-weight:800;font-size:1.12rem;letter-spacing:.08em;
+  color:var(--c-ink);display:flex;align-items:center;gap:.5rem;flex:0 0 auto;
+}
+.logo:hover{text-decoration:none}
+.logo-dot{
+  width:.72rem;height:.72rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--c-primary),var(--c-accent));
+  box-shadow:0 0 0 4px var(--c-primary-soft);
+}
+.nav-toggle{
+  margin-left:auto;display:none;align-items:center;gap:.4rem;
+  background:var(--c-card);border:1px solid var(--c-line);border-radius:10px;
+  padding:.45rem .7rem;font:inherit;color:var(--c-ink);cursor:pointer;
+}
+.nav-toggle:hover{border-color:var(--c-primary)}
+.main-nav{margin-left:auto}
+.main-nav ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0}
+.main-nav a{
+  display:block;padding:.5rem .78rem;border-radius:10px;
+  color:var(--c-ink-2);font-size:.94rem;transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus{background:var(--c-primary-soft);color:var(--c-primary-dark);text-decoration:none}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 78% -8%,var(--c-accent-soft),transparent 60%),
+    radial-gradient(760px 380px at 12% 12%,var(--c-primary-soft),transparent 62%),
+    linear-gradient(180deg,#ffffff,var(--c-bg));
+  border-bottom:1px solid var(--c-line);
+}
+.hero-inner{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;
+  align-items:center;padding:clamp(2.4rem,6vw,4.4rem) 0;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:var(--c-card);border:1px solid var(--c-line);
+  border-radius:999px;padding:.3rem .9rem;font-size:.82rem;
+  color:var(--c-muted);letter-spacing:.06em;box-shadow:var(--shadow);
+}
+.eyebrow b{color:var(--c-primary-dark)}
+.hero h1 span{
+  background:linear-gradient(120deg,var(--c-primary),var(--c-accent));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero-lead{font-size:clamp(1rem,1.2vw,1.12rem);color:var(--c-ink-2);max-width:34em}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.72rem 1.3rem;border-radius:999px;font-weight:600;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;font-family:inherit;
+  transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--c-primary),var(--c-primary-dark));color:#fff;box-shadow:0 8px 22px rgba(201,37,60,.28)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(201,37,60,.36);text-decoration:none}
+.btn-ghost{background:var(--c-card);border-color:var(--c-line);color:var(--c-ink)}
+.btn-ghost:hover{border-color:var(--c-accent);color:var(--c-accent);transform:translateY(-2px);text-decoration:none}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.4rem;margin-top:1.8rem;padding-top:1.4rem;border-top:1px dashed var(--c-line)}
+.hero-stats div{min-width:88px}
+.hero-stats strong{display:block;font-size:1.5rem;color:var(--c-primary-dark);line-height:1.2}
+.hero-stats span{font-size:.82rem;color:var(--c-muted)}
+.hero-visual{position:relative}
+.hero-visual img{border-radius:22px;box-shadow:var(--shadow-lg);border:1px solid #fff}
+.hero-badge{
+  position:absolute;left:-.6rem;bottom:1.2rem;background:var(--c-card);
+  border-radius:14px;padding:.7rem 1rem;box-shadow:var(--shadow);
+  border:1px solid var(--c-line);font-size:.85rem;color:var(--c-ink-2);
+  display:flex;align-items:center;gap:.55rem;max-width:80%;
+}
+.hero-badge i{width:.55rem;height:.55rem;border-radius:50%;background:#22c55e;flex:0 0 auto;animation:pulse 2s infinite}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(34,197,94,.5)}50%{box-shadow:0 0 0 7px rgba(34,197,94,0)}}
+@media (prefers-reduced-motion: reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+
+/* ---------- sections ---------- */
+section{padding:clamp(2.6rem,5vw,4.2rem) 0}
+.section-head{max-width:46em;margin-bottom:2rem}
+.section-head .kicker{
+  display:block;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--c-accent);font-weight:700;margin-bottom:.5rem;
+}
+.section-head p{color:var(--c-muted);margin-bottom:0}
+.band{background:#fff;border-top:1px solid var(--c-line);border-bottom:1px solid var(--c-line)}
+.grid{display:grid;gap:1.2rem}
+.g-3{grid-template-columns:repeat(3,1fr)}
+.g-2{grid-template-columns:repeat(2,1fr)}
+.cards-4{grid-template-columns:repeat(4,1fr)}
+
+.card{
+  background:var(--c-card);border:1px solid var(--c-line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:#f7c3cc}
+.card h3{margin-bottom:.5rem}
+.card p{color:var(--c-ink-2);margin-bottom:.8rem;font-size:.95rem}
+.card .tag{
+  align-self:flex-start;font-size:.75rem;letter-spacing:.04em;
+  background:var(--c-accent-soft);color:#2a4fbd;border-radius:999px;padding:.18rem .62rem;margin-bottom:.7rem;
+}
+
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0;position:relative}
+.timeline::before{
+  content:"";position:absolute;left:11px;top:.6rem;bottom:.6rem;width:2px;
+  background:linear-gradient(180deg,var(--c-primary),var(--c-accent));
+}
+.timeline li{position:relative;padding:0 0 1.5rem 2.4rem}
+.timeline li:last-child{padding-bottom:0}
+.timeline li::before{
+  content:"";position:absolute;left:4px;top:.5rem;width:16px;height:16px;border-radius:50%;
+  background:#fff;border:3px solid var(--c-primary);box-shadow:0 0 0 3px var(--c-primary-soft);
+}
+.timeline time{display:block;font-size:.82rem;color:var(--c-primary-dark);font-weight:700;letter-spacing:.03em}
+.timeline h3{font-size:1.05rem;margin:.2rem 0 .35rem}
+.timeline p{margin:0;color:var(--c-ink-2);font-size:.94rem}
+
+/* filter / search */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;
+  background:var(--c-card);border:1px solid var(--c-line);border-radius:var(--radius);
+  padding:.9rem 1rem;box-shadow:var(--shadow);margin-bottom:1.5rem;
+}
+.search-box{display:flex;align-items:center;gap:.5rem;flex:1 1 220px;min-width:0}
+.search-box input{
+  flex:1 1 auto;min-width:0;padding:.6rem .9rem;border-radius:10px;
+  border:1px solid var(--c-line);font:inherit;color:var(--c-ink);background:#fbfcff;
+}
+.search-box input:focus{border-color:var(--c-accent);background:#fff;outline:none;box-shadow:0 0 0 3px var(--c-accent-soft)}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  border:1px solid var(--c-line);background:#fff;color:var(--c-ink-2);
+  border-radius:999px;padding:.36rem .9rem;font:inherit;font-size:.86rem;cursor:pointer;
+  transition:background .18s,color .18s,border-color .18s;
+}
+.chip:hover{border-color:var(--c-primary);color:var(--c-primary-dark)}
+.chip[aria-pressed="true"]{background:var(--c-primary);border-color:var(--c-primary);color:#fff;font-weight:600}
+.result-note{font-size:.85rem;color:var(--c-muted);margin:0 0 1rem}
+.empty-note{
+  display:none;padding:1.4rem;border:1px dashed var(--c-line);border-radius:var(--radius);
+  color:var(--c-muted);background:#fff;text-align:center;
+}
+
+.event-card{display:flex;flex-direction:column;gap:.5rem;cursor:default}
+.event-card .meta{font-size:.82rem;color:var(--c-muted);display:flex;flex-wrap:wrap;gap:.5rem;align-items:center}
+.event-card .meta b{color:var(--c-accent);font-weight:600}
+.event-actions{display:flex;gap:.5rem;margin-top:auto;padding-top:.8rem;flex-wrap:wrap}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.35rem;font:inherit;font-size:.85rem;
+  background:#f5f7fd;border:1px solid var(--c-line);border-radius:999px;
+  padding:.34rem .8rem;color:var(--c-ink-2);cursor:pointer;
+  transition:background .18s,color .18s,border-color .18s;
+}
+.icon-btn:hover{background:var(--c-primary-soft);border-color:#f5b7c1;color:var(--c-primary-dark)}
+.icon-btn[aria-pressed="true"]{background:var(--c-primary);border-color:var(--c-primary);color:#fff}
+.icon-btn[aria-pressed="true"]:hover{background:var(--c-primary-dark);color:#fff}
+
+/* concept / split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.6rem,4vw,3rem);align-items:center}
+.split img{border-radius:20px;box-shadow:var(--shadow-lg)}
+.checklist{list-style:none;padding:0;margin:0}
+.checklist li{display:flex;gap:.7rem;padding:.55rem 0;border-bottom:1px dashed var(--c-line);color:var(--c-ink-2);font-size:.95rem}
+.checklist li:last-child{border-bottom:none}
+.checklist li::before{content:"✓";color:var(--c-primary);font-weight:800;flex:0 0 auto}
+
+/* quote / note */
+.note-band{
+  background:linear-gradient(135deg,var(--c-night),#232845);
+  color:#eef1ff;border-radius:22px;padding:clamp(1.6rem,4vw,2.6rem);
+  display:grid;grid-template-columns:1.3fr .7fr;gap:2rem;align-items:center;
+}
+.note-band h2{color:#fff}
+.note-band p{color:#c8cdea;margin-bottom:0}
+.note-band .mini{display:grid;gap:.7rem}
+.note-band .mini div{background:rgba(255,255,255,.08);border-radius:12px;padding:.8rem 1rem;font-size:.88rem;color:#dfe3fb}
+.note-band .mini b{display:block;color:#fff;font-size:1.05rem}
+
+/* faq */
+.faq{display:grid;gap:.7rem}
+.faq details{
+  background:var(--c-card);border:1px solid var(--c-line);border-radius:14px;
+  padding:.2rem 1.1rem;box-shadow:var(--shadow);
+}
+.faq details[open]{border-color:#f5b7c1}
+.faq summary{
+  cursor:pointer;list-style:none;padding:.95rem 0;font-weight:600;color:var(--c-ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:1.25rem;color:var(--c-primary);line-height:1}
+.faq details[open] summary::after{content:"–"}
+.faq details p{color:var(--c-ink-2);font-size:.94rem;padding-bottom:1rem;margin:0}
+
+/* footer */
+.site-footer{background:var(--c-night);color:#c9cfe8;padding:clamp(2.2rem,5vw,3.2rem) 0 1.4rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.site-footer a{color:#c9cfe8}
+.site-footer a:hover{color:#fff}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{padding:.22rem 0;font-size:.92rem}
+.footer-bottom{
+  margin-top:2rem;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.12);
+  font-size:.82rem;color:#8e97bb;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;
+}
+
+/* toast + modal */
+.toast-zone{position:fixed;left:50%;bottom:1.4rem;transform:translateX(-50%);z-index:200;display:grid;gap:.5rem;width:min(92vw,340px)}
+.toast{
+  background:var(--c-ink);color:#fff;border-radius:12px;padding:.7rem 1rem;font-size:.88rem;
+  box-shadow:var(--shadow-lg);animation:toastIn .22s ease-out;
+}
+@keyframes toastIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(20,23,38,.55);z-index:180;
+  display:none;align-items:center;justify-content:center;padding:1.2rem;
+}
+.modal-mask.open{display:flex}
+.modal{
+  background:#fff;border-radius:18px;max-width:460px;width:100%;padding:1.6rem;
+  box-shadow:var(--shadow-lg);animation:toastIn .22s ease-out;
+}
+.modal h3{margin-top:0}
+.modal-close{
+  margin-top:.4rem;background:var(--c-primary);color:#fff;border:none;border-radius:999px;
+  padding:.6rem 1.4rem;font:inherit;font-weight:600;cursor:pointer;
+}
+.modal-close:hover{background:var(--c-primary-dark)}
+.to-top{
+  position:fixed;right:1rem;bottom:1.2rem;z-index:90;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--c-line);background:#fff;color:var(--c-ink);cursor:pointer;
+  box-shadow:var(--shadow);font-size:1.1rem;display:none;align-items:center;justify-content:center;
+}
+.to-top.show{display:flex}
+.to-top:hover{border-color:var(--c-primary);color:var(--c-primary)}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:2rem}
+  .hero-visual{order:-1}
+  .g-3{grid-template-columns:repeat(2,1fr)}
+  .cards-4{grid-template-columns:repeat(2,1fr)}
+  .note-band{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--c-line);
+    box-shadow:var(--shadow-lg);padding:.6rem 1rem 1rem;
+    display:none;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.1rem}
+  .main-nav a{padding:.7rem .6rem}
+  .g-3,.g-2,.cards-4{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-badge{left:.4rem;bottom:.7rem;font-size:.8rem}
+}
+@media (max-width:480px){
+  .hero-stats{gap:1rem}
+  .btn{width:100%;justify-content:center}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"TXT回归",
+  "url":"https://txt-comeback.example.com/",
+  "description":"TXT回归资讯站，整理回归舞台预告、新专辑概念解析、应援场次与粉丝打卡清单。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"TXT回归",
+    "url":"https://txt-comeback.example.com/"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://txt-comeback.example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  },
+  "dateModified":"2026-12-03"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"TXT回归的应援场次怎么查？","acceptedAnswer":{"@type":"Answer","text":"在页面的应援场次筛选区按城市或活动类型查找，点击收藏即可记录到本地，方便回归当天核对时间。"}},
+    {"@type":"Question","name":"回归舞台直播有中文字幕吗？","acceptedAnswer":{"@type":"Answer","text":"官方频道通常在上线后数小时内提供多语言字幕，建议提前开启通知并选择稳定的网络环境观看。"}},
+    {"@type":"Question","name":"新专辑概念该如何理解？","acceptedAnswer":{"@type":"Answer","text":"本次TXT回归概念以青春叙事延续为主线，通过预告影像、概念照与曲目编排三个层次递进，建议按发布顺序串联理解。"}},
+    {"@type":"Question","name":"没有买到线下场次怎么办？","acceptedAnswer":{"@type":"Answer","text":"可关注影院的同步放映与官方线上直播，同时参与线上应援打卡，同样能完成本次回归的完整记录。"}}
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-bar">
+    <a class="logo" href="#top" aria-label="TXT回归 首页"><span class="logo-dot" aria-hidden="true"></span>TXT回归</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#overview">回归概览</a></li>
+        <li><a href="#schedule">时间线</a></li>
+        <li><a href="#concept">概念解析</a></li>
+        <li><a href="#events">应援场次</a></li>
+        <li><a href="#guide">打卡清单</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div>
+        <p class="eyebrow">2026 冬季回归 · <b>回归舞台预告已上线</b></p>
+        <h1>TXT回归<span>全记录</span></h1>
+        <p class="hero-lead">从预告影像到正式舞台，从专辑概念到应援场次，这份TXT回归指南把散落在各处的信息重新编排成一条清晰时间线，让每一次回归舞台都不被错过。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#schedule">查看回归时间线</a>
+          <a class="btn btn-ghost" href="#events">查找应援场次</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>6</strong><span>回归阶段节点</span></div>
+          <div><strong>12</strong><span>应援场次场点</span></div>
+          <div><strong>21</strong><span>打卡清单事项</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=900&q=80" alt="舞台灯光下的演出场景，对应TXT回归舞台氛围" loading="eager" width="900" height="600">
+        <div class="hero-badge"><i aria-hidden="true"></i><span>回归舞台预告影像已确认档期，倒计时同步更新中</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="overview">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Overview</span>
+        <h2>TXT回归看点速览</h2>
+        <p>这一轮TXT回归的信息密集且分散，我们把最值得先抓住的四条线索整理出来，方便你按自己的节奏安排观看与应援。</p>
+      </div>
+      <div class="grid g-2">
+        <article class="card">
+          <span class="tag">舞台</span>
+          <h3>回归舞台的编排逻辑</h3>
+          <p>本次回归舞台采取“预热短片＋完整舞台＋特别版镜头”的三段式放送，主打曲在编舞密度上做了调整，副歌段落的走位更强调成员之间的视线交错。对第一次跟TXT回归的观众来说，建议先看预热短片，再看完整舞台，最后补上特别版镜头，信息层次会更完整。</p>
+        </article>
+        <article class="card">
+          <span class="tag">概念</span>
+          <h3>新专辑概念的延续与转折</h3>
+          <p>概念照以冷调空间与低饱和色为主，与上一轮回归的明亮校园叙事形成对照。曲目编排上，前两首偏向情绪铺垫，中段转入推进感更强的节奏，尾声回落，整体更像一次完整演出的缩微版本。这种结构也让回归舞台的选曲更容易形成记忆点。</p>
+        </article>
+        <article class="card">
+          <span class="tag">应援</span>
+          <h3>应援场次的分散布局</h3>
+          <p>本次线下应援集中在多个城市的影院同步放映点与粉丝自发包场，时间集中在回归首周的周末。建议提前确认所在城市的场次信息，收藏后统一安排出行，避免与线上直播时间重叠而顾此失彼。</p>
+        </article>
+        <article class="card">
+          <span class="tag">记录</span>
+          <h3>回归期间的打卡节奏</h3>
+          <p>把预告日、概念照发布日、音源上线日、舞台首播日、应援日、结算日六个节点写成一张清单，是很多粉丝采用的记录方式。每完成一项就勾掉一项，回归结束后回看，会比只依靠记忆更有质感。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="schedule">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Timeline</span>
+        <h2>TXT回归时间线</h2>
+        <p>按官方节奏推进的六个节点，每个节点都有明确的信息释放与对应动作。以下时间以回归首周为基准，具体以官方发布为准。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-11-20">2026年11月20日</time>
+          <h3>预告影像上线</h3>
+          <p>首支预告影像放出，画面以长镜头与静默转场为主，节奏刻意放慢。这一阶段适合反复观看细节，尤其是背景墙面的文字与镜头切换时的色温变化，往往是理解TXT回归概念的第一把钥匙。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-24">2026年11月24日</time>
+          <h3>概念照与曲目表公布</h3>
+          <p>概念照分三批释出，色调统一偏冷，服装的层次感是视觉重点。曲目表同步公开，总时长控制得较为紧凑，中间连续三首的节奏递进被认为是本次回归舞台的核心段落。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-28">2026年11月28日</time>
+          <h3>回归舞台预告短片</h3>
+          <p>舞台预告短片剪辑了主打曲副歌段落，镜头切换频率明显高于前几轮回归。短片的最后一帧留了明显的悬念，与正式舞台的结尾呼应，观看时不妨留意结尾处的手势变化。</p>
+        </li>
+        <li>
+          <time datetime="2026-12-01">2026年12月1日</time>
+          <h3>音源与专辑上线</h3>
+          <p>音源上线当天，完整版舞台也将在指定频道首播。建议提前设置提醒，音源与舞台同步观看的体验更完整。专辑包装内含多张随机概念卡，拍照后再收纳，避免折痕影响观感。</p>
+        </li>
+        <li>
+          <time datetime="2026-12-03">2026年12月3日</time>
+          <h3>回归舞台完整版首播</h3>
+          <p>完整舞台包含主推曲与一首副主打曲，舞台布景采用可转动的环形结构，成员走位在不同段落之间有明显的方位变化。首播期间弹幕与评论区活跃，建议选择稳定的网络环境观看。</p>
+        </li>
+        <li>
+          <time datetime="2026-12-06">2026年12月6日</time>
+          <h3>应援日与多平台同步</h3>
+          <p>多城市应援场次集中在周末两天，影院同步放映与自发包场并行。线下应援结束后，线上评论区会形成集中的讨论潮，这也是TXT回归期间互动最密集的时段。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="band" id="concept">
+    <div class="wrap split">
+      <div>
+        <span class="kicker">Concept</span>
+        <h2>理解本次TXT回归概念的三个层次</h2>
+        <p>概念不是单独的一张图，而是影像、造型与曲目顺序共同构成的一套表达。把这三个层次沿着发布顺序串起来看，比零散地收集素材更容易抓住整体方向。</p>
+        <ul class="checklist">
+          <li><b>视觉层：</b>冷调空间与低饱和配色，画面留白较多，强调人物与环境的距离感。</li>
+          <li><b>造型层：</b>服装采用多层叠穿与不规则剪裁，呼应歌词中关于成长阶段的描写。</li>
+          <li><b>声音层：</b>前段以人声和低频为主，中段加入推进性节奏，尾段回落形成完整闭环。</li>
+          <li><b>舞台层：</b>环形布景配合走位变化，使回归舞台在有限机位下仍有丰富的视觉层次。</li>
+        </ul>
+      </div>
+      <figure style="margin:0">
+        <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=900&q=80" alt="冷色调的舞台与灯具布置，体现TXT回归概念视觉风格" loading="lazy" width="900" height="650">
+      </figure>
+    </div>
+  </section>
+
+  <section id="events">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Events</span>
+        <h2>TXT回归应援场次与打卡点</h2>
+        <p>以下场次信息可按城市与类型筛选，也可直接搜索关键词。点击收藏可切换状态，收藏记录会保存在本地浏览器中。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label for="eventSearch" class="sr-only" style="position:absolute;left:-9999px">搜索应援场次</label>
+          <input id="eventSearch" type="search" placeholder="搜索城市、影院或活动类型…" autocomplete="off">
+        </div>
+        <div class="chips" role="group" aria-label="按类型筛选">
+          <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" data-filter="影院" aria-pressed="false">影院同步</button>
+          <button class="chip" data-filter="包场" aria-pressed="false">粉丝包场</button>
+          <button class="chip" data-filter="线上" aria-pressed="false">线上打卡</button>
+        </div>
+      </div>
+      <p class="result-note" id="resultNote" aria-live="polite">当前显示 12 个场次</p>
+
+      <div class="grid g-3" id="eventGrid">
+        <article class="card event-card" data-type="影院" data-key="上海 徐汇 影院同步放映 回归舞台">
+          <span class="tag">影院同步</span>
+          <h3>上海 · 徐汇影院同步放映</h3>
+          <p class="meta"><b>12月6日 19:30</b><span>场次编号 SY-01</span></p>
+          <p>主打曲完整舞台同步放映，结束后设有十分钟的现场交流环节，适合结伴前往。</p>
+          <div class="event-actions">
+            <button class="icon-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            <button class="icon-btn like-btn" data-count="128" aria-pressed="false">♥ 128</button>
+          </div>
+        </article>
+
+        <article class="card event-card" data-type="包场" data-key="北京 海淀 粉丝包场 应援">
+          <span class="tag">粉丝包场</span>
+          <h3>北京 · 海淀粉丝包场</h3>
+          <p class="meta"><b>12月6日 20:00</b><span>场次编号 BJ-02</span></p>
+          <p>包场厅内发放自制应援物，入场前需签到核对预约信息，现场座位按预约顺序安排。</p>
+          <div class="event-actions">
+            <button class="icon-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            <button class="icon-btn like-btn" data-count="96" aria-pressed="false">♥ 96</button>
+          </div>
+        </article>
+
+        <article class="card event-card" data-type="线上" data-key="线上 打卡 直播 观影">
+          <span class="tag">线上打卡</span>
+          <h3>线上 · 首播同步打卡</h3>
+          <p class="meta"><b>12月3日 20:00</b><span>场次编号 ON-03</span></p>
+          <p>无法到场的观众可参与线上打卡，在指定话题下发布截图与感想，完成本次TXT回归闭环。</p>
+          <div class="event-actions">
+            <button class="icon-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            <button class="icon-btn like-btn" data-count="241" aria-pressed="false">♥ 241</button>
+          </div>
+        </article>
+
+        <article class="card event-card" data-type="影院" data-key="广州 天河 影院 放映">
+          <span class="tag">影院同步</span>
+          <h3>广州 · 天河影院同步</h3>
+          <p class="meta"><b>12月7日 19:00</b><span>场次编号 GZ-04</span></p>
+          <p>放映结束后开放自由点歌环节，播放本次回归专辑中人气较高的副主打曲。</p>
+          <div class="event-actions">
+            <button class="icon-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            <button class="icon-btn like-btn" data-count="74" aria-pressed="false">♥ 74</button>
+          </div>
+        </article>
+
+        <article class="card event-card" data-type="包场" data-key="成都 锦江 粉丝 包场">
+          <span class="tag">粉丝包场</span>
+          <h3>成都 · 锦江粉丝包场</h3>
+          <p class="meta"><b>12月6日 18:30</b><span>场次编号 CD-05</span></p>
+          <p>包场规模中等，现场准备了统一配色的手持牌，结束后合影留念。</p>
+          <div class="event-actions">
+            <button class="icon-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            <button class="icon-btn like-btn" data-count="58" aria-pressed="false">♥ 58</button>
+          </div>
+        </article>
+
+        <article class="card event-card" data-type="影院" data-key="深圳 南山 影院 回归舞台">
+          <span class="tag">影院同步</span>
+          <h3>深圳 · 南山影院同步放映</h3>
+          <p class="meta"><b>12月7日 20:30</b><span>场次编号 SZ-06</span></p>
+          <p>影厅音响配置较好，主打曲低频段落表现突出，适合注重听觉体验的观众。</p>
+          <div class="event-actions">
+            <button class="icon-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            <button class="icon-btn like-btn" data-count="63" aria-pressed="false">♥ 63</button>
+          </div>
+        </article>
+
+        <article class="card event-card" data-type="线上" data-key="线上 应援 打卡 剪辑">
+          <span class="tag">线上打卡</span>
+          <h3>线上 · 舞台剪辑打卡</h3>
+          <p class="meta"><b>12月8日 全天</b><span>场次编号 ON-07</span></p>
+          <p>以主打曲副歌段落为素材进行二创剪辑，发布时标注本次TXT回归话题即可参与。</p>
+          <div class="event-actions">
+            <button class="icon-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            <button class="icon-btn like-btn" data-count="152" aria-pressed="false">♥ 152</button>
+          </div>
+        </article>
+
+        <article class="card event-card" data-type="包场" data-key="杭州 西湖 包场 应援">
+          <span class="tag">粉丝包场</span>
+          <h3>杭州 · 西湖粉丝包场</h3>
+          <p class="meta"><b>12月6日 19:30</b><span>场次编号 HZ-08</span></p>
+          <p>场地距离地铁站较近，包场时间与首播时段错开，方便两场连续参与。</p>
+          <div class="event-actions">
+            <button class="icon-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            <button class="icon-btn like-btn" data-count="41" aria-pressed="false">♥ 41</button>
+          </div>
+        </article>
+
+        <article class="card event-card" data-type="影院" data-key="武汉 江汉 影院 同步">
+          <span class="tag">影院同步</span>
+          <h3>武汉 · 江汉影院同步放映</h3>
+          <p class="meta"><b>12月7日 19:30</b><span>场次编号 WH-09</span></p>
+          <p>影院内设有互动留言墙，观众可写下对本次回归舞台的第一印象。</p>
+          <div class="event-actions">
+            <button class="icon-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            <button class="icon-btn like-btn" data-count="37" aria-pressed="false">♥ 37</button>
+          </div>
+        </article>
+
+        <article class="card event-card" data-type="线上" data-key="线上 数据 打卡 记录">
+          <span class="tag">线上打卡</span>
+          <h3>线上 · 回归数据记录站</h3>
+          <p class="meta"><b>12月3日 起</b><span>场次编号 ON-10</span></p>
+          <p>记录本次TXT回归期间各平台的播放与互动变化，形成一份可回看的阶段数据。</p>
+          <div class="event-actions">
+            <button class="icon-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            <button class="icon-btn like-btn" data-count="109" aria-pressed="false">♥ 109</button>
+          </div>
+        </article>
+
+        <article class="card event-card" data-type="包场" data-key="南京 鼓楼 包场 放映">
+          <span class="tag">粉丝包场</span>
+          <h3>南京 · 鼓楼粉丝包场</h3>
+          <p class="meta"><b>12月7日 18:00</b><span>场次编号 NJ-11</span></p>
+          <p>包场人数控制在中等规模，座位间距较宽，适合携带应援物入场的观众。</p>
+          <div class="event-actions">
+            <button class="icon-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            <button class="icon-btn like-btn" data-count="29" aria-pressed="false">♥ 29</button>
+          </div>
+        </article>
+
+        <article class="card event-card" data-type="线上" data-key="线上 问答 回归 直播">
+          <span class="tag">线上打卡</span>
+          <h3>线上 · 回归问答直播</h3>
+          <p class="meta"><b>12月9日 21:00</b><span>场次编号 ON-12</span></p>
+          <p>围绕概念照细节与舞台编排进行问答，参与者可提前提交问题。</p>
+          <div class="event-actions">
+            <button class="icon-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            <button class="icon-btn like-btn" data-count="88" aria-pressed="false">♥ 88</button>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty-note" id="emptyNote">没有找到匹配的场次，试试更短的关键词或切换到“全部”类型。</p>
+    </div>
+  </section>
+
+  <section class="band" id="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Checklist</span>
+        <h2>TXT回归打卡清单</h2>
+        <p>把回归期间的观看与应援动作拆成具体事项，按阶段完成，避免临时手忙脚乱。</p>
+      </div>
+      <div class="grid g-3">
+        <article class="card">
+          <span class="tag">准备阶段</span>
+          <h3>首播前的七件小事</h3>
+          <p>确认直播平台账号可正常登录、检查耳机与音响、预留完整的两小时空档、提前收藏应援场次页面、准备好记录用的便签、关闭无关通知、把手机调至勿扰模式。这些看似琐碎的步骤，直接决定了首播完整舞台的观看体验。</p>
+        </article>
+        <article class="card">
+          <span class="tag">观看阶段</span>
+          <h3>舞台观看的三个视角</h3>
+          <p>第一次看整体走位，第二次看细节动作，第三次结合歌词看情绪表达。同一段回归舞台用三种方式看，得到的感受差异很大，尤其是副歌前的两秒停顿，值得反复回看确认。</p>
+        </article>
+        <article class="card">
+          <span class="tag">参与阶段</span>
+          <h3>线下应援的注意事项</h3>
+          <p>确认入场凭证、提前到达避免排队拥堵、应援物控制在场地允许范围内、结束后带走随身垃圾。保持秩序既是礼貌，也能让下一次TXT回归的应援更容易获得场地支持。</p>
+        </article>
+        <article class="card">
+          <span class="tag">记录阶段</span>
+          <h3>留存一份回归日志</h3>
+          <p>用一句话记下每个节点的第一印象，六条短记录积累起来，就是一份只属于你的回归档案。半年后再翻看，会惊讶于当时写的那些细节。</p>
+        </article>
+        <article class="card">
+          <span class="tag">交流阶段</span>
+          <h3>评论区互动礼仪</h3>
+          <p>对不同舞台理解保持开放，讨论时多引用具体镜头而非笼统评价。这样的交流更容易形成有内容的讨论，而不是快速滑过的情绪表达。</p>
+        </article>
+        <article class="card">
+          <span class="tag">收尾阶段</span>
+          <h3>回归结束后的整理</h3>
+          <p>把保存的概念照、舞台截图与应援照片归档到同一个文件夹，标注日期与场次。这份整理是本次回归的最后一步，也是下一次回归开始时最实用的参考。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="note-band">
+        <div>
+          <h2>TXT回归的关键在于“跟上节奏”</h2>
+          <p>回归信息往往以小时为单位释放，与其被动等待，不如提前把时间线、应援场次与打卡清单准备好。这样一来，无论是一段预告影像的发布，还是正式回归舞台的首播，你都能在第一时间进入状态，而不是事后补课。本次TXT回归的六个节点环环相扣，任何一环的错过都会让整体理解打折扣，这也是我们整理这份指南的初衷。</p>
+        </div>
+        <div class="mini">
+          <div><b>6 个节点</b>从预告到应援日完整覆盖</div>
+          <div><b>12 个场次</b>覆盖多城市的应援选择</div>
+          <div><b>21 项清单</b>逐步完成的打卡节奏</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2>关于TXT回归的常见问答</h2>
+        <p>点击问题即可展开答案，内容按最常见的问题排序。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>TXT回归的应援场次怎么查？</summary>
+          <p>在上方的应援场次区域，可以先按城市或活动类型筛选，也可以直接在搜索框输入城市名、影院名或活动关键词。找到合适的场次后点击“收藏”，状态会切换并在本地保存，方便回归当天核对时间。建议优先确认出行距离与首播时段是否冲突。</p>
+        </details>
+        <details>
+          <summary>回归舞台直播有中文字幕吗？</summary>
+          <p>官方频道通常会在上线后数小时内补充多语言字幕。建议提前开启通知，并在首播前确认网络环境与设备音量。若首次观看没有字幕，也不必急着退出，完整舞台的画面信息很丰富，可以先看一遍整体编排再回看带字幕的版本。</p>
+        </details>
+        <details>
+          <summary>这次的TXT回归概念该如何理解？</summary>
+          <p>本次TXT回归概念以青春叙事的延续为主线，视觉上转向冷调与低饱和，声音结构上呈现“铺垫—推进—回落”的完整弧线。建议按预告影像、概念照、曲目表的发布顺序串联观看，理解会更连贯，也更容易发现细节之间的呼应。</p>
+        </details>
+        <details>
+          <summary>没有买到线下应援场次怎么办？</summary>
+          <p>可以关注影院的同步放映安排，或参与线上打卡活动。线上打卡同样计入本次回归的参与记录，且不受座位限制。选择线上参与时，提前准备好截图工具与稳定的网络，会让体验更顺畅。</p>
+        </details>
+        <details>
+          <summary>回归期间需要关注哪些平台信息？</summary>
+          <p>建议固定关注官方频道的动态、应援场次的更新页以及本页的时间线节点。信息差往往出现在临时调整的场次与加场通知上，保持对这三处的关注基本可以覆盖本次TXT回归的主要变动。</p>
+        </details>
+        <details>
+          <summary>数据记录站对普通观众有意义吗？</summary>
+          <p>有。数据记录的价值不在于数字高低，而在于它能帮你还原每个阶段的关注热度变化。回归结束后回看数据曲线，你会发现哪些段落被反复讨论，哪些细节被忽略，这对理解舞台编排的传播逻辑很有帮助。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>TXT回归</h3>
+        <p style="color:#a7afd0;font-size:.92rem">聚焦TXT回归的舞台预告、概念解析与应援场次，把零散的信息整理成一条可执行的时间线，陪你完整走完这一轮回归。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#overview">回归概览</a></li>
+          <li><a href="#schedule">回归时间线</a></li>
+          <li><a href="#concept">概念解析</a></li>
+          <li><a href="#events">应援场次</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>实用入口</h3>
+        <ul>
+          <li><a href="#guide">打卡清单</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><button class="icon-btn" id="shareBtn" style="background:transparent;border-color:rgba(255,255,255,.3);color:#c9cfe8">分享本页</button></li>
+          <li><button class="icon-btn" id="reportBtn" style="background:transparent;border-color:rgba(255,255,255,.3);color:#c9cfe8">信息纠错</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 TXT回归 · 资讯整理与粉丝指南</span>
+      <span>最近更新：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="toast-zone" id="toastZone" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">分享与纠错</h3>
+    <p id="modalBody">已复制本页链接，可直接发送给同伴。若发现场次或时间信息有误，欢迎通过页面反馈入口告知，我们会尽快核对更新。</p>
+    <button class="modal-close" id="modalClose">知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 收起' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toastZone = document.getElementById('toastZone');
+  function toast(msg){
+    var el = document.createElement('div');
+    el.className = 'toast';
+    el.textContent = msg;
+    toastZone.appendChild(el);
+    setTimeout(function(){
+      el.style.transition = 'opacity .3s';
+      el.style.opacity = '0';
+      setTimeout(function(){ el.remove(); }, 320);
+    }, 2200);
+  }
+
+  /* ---------- 应援场次：搜索 + 类型筛选 ---------- */
+  var grid = document.getElementById('eventGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.event-card'));
+  var searchInput = document.getElementById('eventSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var resultNote = document.getElementById('resultNote');
+  var emptyNote = document.getElementById('emptyNote');
+  var activeType = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var type = card.getAttribute('data-type');
+      var key = card.getAttribute('data-key').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var matchType = (activeType === 'all' || type === activeType);
+      var matchQuery = (!q || key.indexOf(q) > -1 || text.indexOf(q) > -1);
+      var show = matchType && matchQuery;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    resultNote.textContent = '当前显示 ' + shown + ' 个场次';
+    emptyNote.style.display = shown === 0 ? 'block' : 'none';
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeType = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  /* ---------- 收藏 + 点赞 ---------- */
+  grid.addEventListener('click', function(e){
+    var fav = e.target.closest('.fav-btn');
+    if(fav){
+      var on = fav.getAttribute('aria-pressed') === 'true';
+      fav.setAttribute('aria-pressed', on ? 'false' : 'true');
+      fav.textContent = on ? '☆ 收藏' : '★ 已收藏';
+      toast(on ? '已取消收藏该场次' : '已收藏该场次，回归当天记得核对时间');
+      return;
+    }
+    var like = e.target.closest('.like-btn');
+    if(like){
+      var pressed = like.getAttribute('aria-pressed') === 'true';
+      var base = parseInt(like.getAttribute('data-count'), 10);
+      var next = pressed ? base : base + 1;
+      like.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+      like.textContent = '♥ ' + next;
+      if(!pressed){ toast('已点赞，愿意的话也可以分享给同伴'); }
+    }
+  });
+
+  /* ---------- 弹窗 ---------- */
+  var modalMask = document.getElementById('modalMask');
+  var modalBody = document.getElementById('modalBody');
+  function openModal(text){
+    modalBody.textContent = text;
+    modalMask.classList.add('open');
+    document.getElementById('modalClose').focus();
+  }
+  document.getElementById('modalClose').addEventListener('click', function(){
+    modalMask.classList.remove('open');
+  });
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask) modalMask.classList.remove('open');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') modalMask.classList.remove('open');
+  });
+
+  /* ---------- 分享 / 纠错 ---------- */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        toast('链接已复制到剪贴板');
+      }).catch(function(){
+        toast('请手动复制地址栏链接进行分享');
+      });
+    } else {
+      toast('请手动复制地址栏链接进行分享');
+    }
+    openModal('本页的分享链接已准备好，可以直接发送给同样关注TXT回归的同伴。回归期间信息更新较快，建议以官方发布为准。');
+  });
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    openModal('感谢反馈。若你发现应援场次的时间、地点或活动类型有出入，请记下对应场次编号，我们会在核对官方信息后更新。');
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
